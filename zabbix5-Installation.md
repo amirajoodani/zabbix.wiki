@@ -19,6 +19,10 @@
 
 `sudo mysql_secure_installation`
 
+`systemctl start mariadb`
+
+`systemctl enable mariadb`
+
 `mysql -u root -p`
 
 `mysql> create database zabbix character set utf8 collate utf8_bin;`
